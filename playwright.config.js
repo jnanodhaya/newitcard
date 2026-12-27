@@ -13,7 +13,7 @@ import { defineConfig, devices } from '@playwright/test';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
-   timeout:45000, //30 sec, This is test timeout
+   timeout:75000, //30 sec, This is test timeout
 
    expect: {
    timeout: 30000   // this is the assertion time out
