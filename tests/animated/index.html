@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Playwright Test Page</title>
+</head>
+<body>
+  <h1 id="title">Hello, Playwright!</h1>
+  <button id="changeTextBtn">Change Text</button>
+
+  <script>
+    const btn = document.getElementById('changeTextBtn');
+    const title = document.getElementById('title');
+
+    btn.addEventListener('click', () => {
+      title.textContent = 'Text Changed!';
+    });
+  </script>
+</body>
+</html>
